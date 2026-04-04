@@ -368,16 +368,17 @@ body {
     }
 }
 
-/* Profile Image */
+/* Profile Image - Perfectly Circular */
 .profile-image {
     width: 100%;
     max-width: 350px;
-    height: auto;
+    height: 350px;
     border-radius: 50%;
     object-fit: cover;
+    object-position: center;
     border: 4px solid rgba(255, 255, 255, 0.3);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-    transition: all 0.3s;
+    transition: all 0.3s ease;
     animation: fadeInScale 0.8s ease;
 }
 
@@ -821,6 +822,7 @@ footer {
     
     .profile-image {
         max-width: 250px;
+        height: 250px;
     }
     
     .projects-grid {
@@ -849,6 +851,7 @@ footer {
     
     .profile-image {
         max-width: 280px;
+        height: 280px;
     }
 }
 

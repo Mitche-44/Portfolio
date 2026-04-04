@@ -5,7 +5,7 @@ My personal portfolio website showcasing my skills, projects, and experience as 
 
 ## Live Demo
 
-Visit the live portfolio: [mitchelle-ngetich-portfolio.vercel.app](https://mitchelle-ngetich-portfolio.vercel.app)
+Visit the live portfolio: [mitchelle-ngetich-portfolio.vercel.app](https://portfolio-sable-eight-27.vercel.app/)
 
 ## About
 
@@ -86,10 +86,6 @@ portfolio/
 
 This portfolio is deployed on Vercel. Any push to the main branch triggers automatic deployment.
 
-```bash
-# Deploy with Vercel CLI
-vercel --prod
-```
 
 ## Contact
 
