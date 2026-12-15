@@ -5,240 +5,172 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mitchelle Ngetich - Full-Stack Software Developer Portfolio">
     <title>Mitchelle Ngetich | Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <a href="#home">MN.</a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="Mitchelle Ngetich, home">MN.</a>
+            <nav id="nav-menu" class="nav-links" aria-label="Main">
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="assets/Mitchelle%20Ngetich%20Cv%20Software%20Engineer%202026.pdf" download class="btn btn-primary btn-sm">Resume</a>
+            </nav>
+            <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-    </nav>
+    </header>
 
     <main>
-        <!-- Hero Section -->
         <section id="home" class="hero">
-            <div class="container">
+            <div class="container hero-grid">
                 <div class="hero-content">
-                    <span class="badge">Full-Stack Software Developer</span>
-                    <h1>Building scalable <span class="highlight">web applications</span> with modern tech</h1>
-                    <p>I'm Mitchelle Ngetich, a full-stack developer specializing in React, Flask, Python, and PostgreSQL. I build responsive, secure, and performant applications that solve real problems.</p>
+                    <p class="status"><span class="dot"></span>Open to new opportunities</p>
+                    <h1>Full-stack developer building web apps that solve real problems.</h1>
+                    <p class="lead">I'm Mitchelle Ngetich. I specialize in React, Flask, Python and PostgreSQL, and I build responsive, secure and fast applications.</p>
                     <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View Projects</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="#projects" class="btn btn-primary">View projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact me</a>
                     </div>
                     <div class="social-links">
-                        <a href="https://github.com/Mitche-44" target="_blank">GitHub</a>
-                        <a href="https://www.linkedin.com/in/mitchell-ngetich" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/Mitche-44" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/mitchell-ngetich" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                         <a href="mailto:mitchellngetich24@gmail.com">Email</a>
                     </div>
                 </div>
                 <div class="hero-image">
-                    <img src="assets/1000480210 (1).webp" alt="Mitchelle Ngetich" class="profile-image">
+                    <img src="assets/1000480210%20(1).webp" alt="Portrait of Mitchelle Ngetich" class="profile-image">
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
+        <section id="projects" class="section">
             <div class="container">
-                <h2>Featured Projects</h2>
-                <p class="section-subtitle">Real-world applications I've built</p>
-                <div class="projects-grid">
-                    <!-- Project 1: TaskMaster Pro -->
-                    <div class="project-card">
-                        <div class="project-image">
-                            <div class="project-icon">TaskFlow</div>
+                <h2>Featured projects</h2>
+                <p class="section-subtitle">Real-world applications I've built.</p>
+
+                <div class="projects-list">
+                    <article class="project">
+                        <div class="project-main">
+                            <h3>Ozone Bio Website</h3>
+                            <p>Multi-page responsive website for a Kenyan agribusiness company turning agricultural waste into premium wellness ingredients, with pages for services, company story and partner enquiries.</p>
+                            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li><li>Vercel</li></ul>
                         </div>
-                        <div class="project-content">
+                        <div class="project-links">
+                            <a href="https://ozoagtec-web.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live demo</a>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <div class="project-main">
                             <h3>TaskMaster Pro</h3>
-                            <p>Full-stack task management application with secure JWT authentication, real-time task tracking, and visual performance statistics.</p>
-                            <div class="tech-stack">
-                                <span>React</span>
-                                <span>Flask</span>
-                                <span>PostgreSQL</span>
-                                <span>JWT</span>
-                                <span>Tailwind CSS</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://dashboard-project-one-tau.vercel.app" target="_blank" class="project-link">Live Demo</a>
-                                <a href="https://github.com/Mitche-44" target="_blank" class="project-link">GitHub</a>
-                            </div>
+                            <p>Full-stack task management app with secure JWT authentication, real-time task tracking and visual progress statistics.</p>
+                            <ul class="tags"><li>React</li><li>Flask</li><li>PostgreSQL</li><li>JWT</li><li>Tailwind CSS</li></ul>
                         </div>
-                    </div>
+                        <div class="project-links">
+                            <a href="https://dashboard-project-one-tau.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live demo</a>
+                            <a href="https://github.com/Mitche-44" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+                        </div>
+                    </article>
 
-                    <!-- Project 2: Edu Hive Learning Platform -->
-                    <div class="project-card">
-                        <div class="project-image">
-                            <div class="project-icon">Edu Hive</div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Edu Hive Learning Platform</h3>
-                            <p>E-learning platform with 50+ courses, secure JWT authentication, role-based access, and real-time discussion forums with SocketIO.</p>
-                            <div class="tech-stack">
-                                <span>Flask</span>
-                                <span>React</span>
-                                <span>PostgreSQL</span>
-                                <span>SocketIO</span>
-                                <span>JWT</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="#" class="project-link">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3: Tour Company Web -->
-                    <div class="project-card">
-                        <div class="project-image">
-                            <div class="project-icon">Tour Booking</div>
-                        </div>
-                        <div class="project-content">
+                    <article class="project">
+                        <div class="project-main">
                             <h3>Tour Company Booking System</h3>
-                            <p>Booking management system with React frontend and Flask backend APIs. Designed relational database for tours, customers, and bookings.</p>
-                            <div class="tech-stack">
-                                <span>Flask</span>
-                                <span>React</span>
-                                <span>MySQL</span>
-                                <span>PostgreSQL</span>
-                                <span>REST APIs</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="#" class="project-link">GitHub</a>
-                            </div>
+                            <p>Booking management system with a React frontend and Flask APIs, backed by a relational database for tours, customers and bookings.</p>
+                            <ul class="tags"><li>Flask</li><li>React</li><li>MySQL</li><li>PostgreSQL</li><li>REST APIs</li></ul>
                         </div>
-                    </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Mitche-44" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+                        </div>
+                    </article>
 
-                    <!-- Project 4: Expense Tracker -->
-                    <div class="project-card">
-                        <div class="project-image">
-                            <div class="project-icon">Expense Tracker</div>
-                        </div>
-                        <div class="project-content">
+                    <article class="project">
+                        <div class="project-main">
                             <h3>Expense Tracker</h3>
-                            <p>Personal finance management tool enabling users to add, update, and delete expenses with persistent storage for tracking spending.</p>
-                            <div class="tech-stack">
-                                <span>React</span>
-                                <span>Node.js</span>
-                                <span>Flask</span>
-                                <span>LocalStorage</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="#" class="project-link">GitHub</a>
-                            </div>
+                            <p>Personal finance tool for adding, updating and deleting expenses, with persistent storage to track spending.</p>
+                            <ul class="tags"><li>React</li><li>Node.js</li><li>Flask</li><li>LocalStorage</li></ul>
                         </div>
-                    </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Mitche-44" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+                        </div>
+                    </article>
 
-                    <!-- Project 5: Weather App -->
-                    <div class="project-card">
-                        <div class="project-image">
-                            <div class="project-icon">Weather App</div>
-                        </div>
-                        <div class="project-content">
+                    <article class="project">
+                        <div class="project-main">
                             <h3>Weather App</h3>
-                            <p>Responsive weather application consuming real-time data from OpenWeather API with asynchronous data fetching and error handling.</p>
-                            <div class="tech-stack">
-                                <span>React</span>
-                                <span>OpenWeather API</span>
-                                <span>CSS3</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://weather-app-bice-five-69.vercel.app/" target="_blank" class="project-link">Live Demo</a>
-                                <a href="https://github.com/Mitche-44" target="_blank" class="project-link">GitHub</a>
-                            </div>
+                            <p>Responsive weather app using real-time OpenWeather data, with asynchronous fetching and error handling.</p>
+                            <ul class="tags"><li>React</li><li>OpenWeather API</li><li>CSS3</li></ul>
                         </div>
-                    </div>
+                        <div class="project-links">
+                            <a href="https://weather-app-bice-five-69.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live demo</a>
+                            <a href="https://github.com/Mitche-44" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="about">
-            <div class="container">
-                <div class="about-content">
-                    <h2>About Me</h2>
-                    <p>I'm a Full-Stack Software Developer with hands-on experience building scalable web applications using React, Flask, Python, and PostgreSQL. I'm skilled in designing responsive user interfaces, developing secure authentication systems, and building efficient RESTful APIs.</p>
-                    <p>I'm a strong problem-solver with a passion for clean, maintainable code and collaborative development in agile environments. I'm eager to contribute to innovative and impactful software solutions.</p>
-                    
-                    <div class="skills">
-                        <h3>Technical Skills</h3>
-                        <div class="skills-grid">
-                            <span>JavaScript</span>
-                            <span>React.js</span>
-                            <span>Python</span>
-                            <span>Flask</span>
-                            <span>PostgreSQL</span>
-                            <span>MySQL</span>
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                            <span>Tailwind CSS</span>
-                            <span>REST APIs</span>
-                            <span>JWT Authentication</span>
-                            <span>Git/GitHub</span>
-                            <span>Docker</span>
-                            <span>Vercel</span>
-                            <span>Figma</span>
-                            <span>WebSockets</span>
-                        </div>
-                    </div>
-
-                    <div class="skills">
-                        <h3>Soft Skills</h3>
-                        <div class="skills-grid">
-                            <span>Problem Solving</span>
-                            <span>Adaptability</span>
-                            <span>Team Collaboration</span>
-                            <span>Communication</span>
-                            <span>Continuous Learning</span>
-                        </div>
-                    </div>
-                    
-                    <a href="assets/Mitchelle%20Ngetich%20Cv%20Software%20Engineer%202026.pdf" download class="btn btn-primary">Download Resume</a>
+        <section id="about" class="section section-soft">
+            <div class="container about-grid">
+                <div>
+                    <h2>About me</h2>
+                    <p>I'm a full-stack software developer with hands-on experience building scalable web applications using React, Flask, Python and PostgreSQL. I design responsive interfaces, build secure authentication systems and write efficient RESTful APIs.</p>
+                    <p>I'm a strong problem-solver who cares about clean, maintainable code and enjoys collaborating in agile teams. I'm eager to contribute to innovative, impactful software.</p>
+                    <a href="assets/Mitchelle%20Ngetich%20Cv%20Software%20Engineer%202026.pdf" download class="btn btn-primary">Download resume</a>
+                </div>
+                <div class="skills">
+                    <h3>Technical skills</h3>
+                    <ul class="tags tags-lg">
+                        <li>JavaScript</li><li>React.js</li><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>MySQL</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>REST APIs</li><li>JWT Authentication</li><li>Git/GitHub</li><li>Docker</li><li>Vercel</li><li>Figma</li><li>WebSockets</li>
+                    </ul>
+                    <h3>Soft skills</h3>
+                    <ul class="tags tags-lg">
+                        <li>Problem solving</li><li>Adaptability</li><li>Team collaboration</li><li>Communication</li><li>Continuous learning</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Get In Touch</h2>
-                <p class="section-subtitle">I'm always open to new opportunities and collaborations</p>
-                <form id="contact-form" class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-                <div id="form-message" class="form-message"></div>
+        <section id="contact" class="section contact">
+            <div class="container contact-grid">
+                <div>
+                    <h2>Let's work together</h2>
+                    <p class="section-subtitle">I'm always open to new opportunities and collaborations. Send a message and I'll get back to you.</p>
+                </div>
+                <div>
+                    <form id="contact-form" class="contact-form">
+                        <input type="hidden" name="access_key" value="9ea54a89-54f6-4c79-8681-5d19c906d733">
+                        <input type="hidden" name="subject" value="New message from your portfolio">
+                        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+                        <div class="form-group">
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-light">Send message</button>
+                    </form>
+                    <div id="form-message" class="form-message" role="status"></div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="container">
+    <footer class="footer">
+        <div class="container footer-inner">
             <p>&copy; 2026 Mitchelle Ngetich. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="#home">Back to Top</a>
-            </div>
+            <a href="#home">Back to top</a>
         </div>
     </footer>
 
